@@ -1,0 +1,34 @@
+[
+  {
+    "content": "Phase 1: Copy all assets (images, video, logo) into frontend/public",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 1: Port globals.css design system (strip Tailwind v4 imports, add fonts)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Convert shared components (Nav, Footer, Logo, Reveal, Magnetic, Tilt3D, TextReveal, Marquee, ScrollProgress, CursorAccent, HeroVideo, HeroParallax, BrandWorlds, Gallery3D, ProcessTimeline, MobileShowcase, Faq, Breadcrumbs, SmileyAdmin, ContactForm) to plain React",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Build animated INOVISION logo intro (reveal then fade into site)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 1: Build pages - Home (Work), About, FAQ, Contact, Privacy, Journal/Blog + router in App.js",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Backend - contact form API + admin (login/inbox/posts/analytics) with FastAPI + MongoDB",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Wire frontend admin + blog to backend",
+    "status": "pending"
+  },
+  {
+    "content": "Testing: End-to-end testing via testing agent + fix issues",
+    "status": "pending"
+  }
+]
