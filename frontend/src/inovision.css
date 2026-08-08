@@ -3766,9 +3766,10 @@ section.iv-section {
   justify-content: center;
   background: radial-gradient(120% 90% at 50% 45%, #141414 0%, #070707 55%, #030303 100%);
   overflow: hidden;
-  /* Class selector beats the universal `* { animation-duration: 0.01ms }`
-     reduced-motion cap, so the exit fade always runs its full duration. */
-  animation: ivIntroExit 3.6s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+  /* Class selector + !important beats the universal `* { animation-duration:
+     0.01ms !important }` reduced-motion cap (class specificity > universal),
+     so the exit fade always runs its full duration and reaches opacity 0. */
+  animation: ivIntroExit 3.6s cubic-bezier(0.76, 0, 0.24, 1) forwards !important;
 }
 @keyframes ivIntroExit {
   0%, 72% { opacity: 1; visibility: visible; pointer-events: auto; }

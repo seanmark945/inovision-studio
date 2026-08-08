@@ -2,7 +2,6 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import "@/inovision.css";
 
 import Layout from "./components/inovision/Layout";
-import IntroOverlay from "./components/inovision/IntroOverlay";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -20,7 +19,6 @@ import AdminAnalytics from "./pages/admin/Analytics";
 function App() {
   return (
     <BrowserRouter>
-      <IntroOverlay />
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
